@@ -391,3 +391,52 @@
     line-height: 6.8rem;
   }
 }
+
+/* ===== Mobile layout hardening: content-driven, no fixed heights, no overlap ===== */
+@media only screen and (max-width: 900px) {
+  .whatIDO {
+    height: auto;
+    min-height: 0;
+    padding: 40px 0 20px;
+    gap: 8px;
+  }
+  /* force cards visible on mobile regardless of GSAP display toggle */
+  .what-box-in {
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    gap: 16px;
+    width: 100%;
+  }
+  .what-box:last-child {
+    height: auto;
+  }
+  /* each card sizes to its own content — adding/removing cards never overflows */
+  .what-content,
+  .what-noTouch:hover,
+  .what-content-active,
+  .what-noTouch:hover ~ .what-content,
+  .what-box-in:hover .what-noTouch:not(:hover),
+  .what-content.what-sibling {
+    height: auto;
+    min-height: 0;
+    padding: 22px 24px;
+    transition: none;
+  }
+  .what-content-in {
+    height: auto;
+    overflow: visible;
+    opacity: 1;
+    animation: none;
+  }
+  /* no accordion on touch: always reveal skillset + tags */
+  .what-content h5,
+  .what-content-flex {
+    opacity: 1 !important;
+  }
+  /* the dashed center divider assumes a fixed 500px column — hide on mobile */
+  .what-border2 {
+    display: none;
+  }
+}
+

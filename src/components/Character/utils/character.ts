@@ -16,11 +16,15 @@ const setCharacter = (
   const loadCharacter = () => {
     return new Promise<GLTF | null>(async (resolve, reject) => {
       try {
-        const encryptedBlob = await decryptFile(
-          "/models/character.enc?v=2",
-          "MyCharacter12"
-        );
-        const blobUrl = URL.createObjectURL(new Blob([encryptedBlob]));
+        const useEncryptedModel = !!globalThis.crypto?.subtle && window.isSecureContext;
+        console.log("[character] secure model loading=", useEncryptedModel);
+        const blobUrl = useEncryptedModel
+          ? URL.createObjectURL(
+              new Blob([
+                await decryptFile("/models/character.enc?v=2", "MyCharacter12"),
+              ])
+            )
+          : "/models/character.glb?v=1";
 
         let character: THREE.Object3D;
         loader.load(

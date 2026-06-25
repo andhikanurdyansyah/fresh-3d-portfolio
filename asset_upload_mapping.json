@@ -1,0 +1,377 @@
+{
+  "education": [
+    {
+      "id": "edu-bachelor-of-computer-science",
+      "title": "Bachelor of Computer Science",
+      "institution": "Universitas Terbuka",
+      "location": "Indonesia",
+      "period": "2021 \u2013 Present",
+      "description": "Focus on Data Analysis and Information Systems.",
+      "bullets": [
+        "Focus on Data Analysis and Information Systems.",
+        "Coursework includes Data Visualization, Systems Analysis, and Cloud Computing."
+      ],
+      "tags": [
+        "data",
+        "cloud"
+      ],
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767023/portfolio/education/aow8tb5ztfxlv25n09dr.png",
+      "linkLabel": "Visit UT",
+      "linkUrl": "https://www.ut.ac.id/"
+    },
+    {
+      "id": "edu-computer-network-engineering",
+      "title": "Computer & Network Engineering",
+      "institution": "Islamic School Vocational High School of Taman Harapan",
+      "location": "",
+      "period": "Graduated",
+      "description": "",
+      "bullets": [],
+      "tags": [
+        "networking"
+      ],
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767025/portfolio/education/q9thqln97g3kfukfgwyp.png",
+      "linkLabel": "Visit Tamhar",
+      "linkUrl": "https://online.tamhar.sch.id/"
+    },
+    {
+      "id": "edu-online-courses",
+      "title": "Online Courses",
+      "institution": "Udemy",
+      "location": "",
+      "period": "Ongoing",
+      "description": "",
+      "bullets": [],
+      "tags": [
+        "self-learning"
+      ],
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767026/portfolio/education/gwknclncu3linflrhhhw.png",
+      "linkLabel": "View Profile",
+      "linkUrl": "https://www.udemy.com/user/andhika-nurdyansyah/"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-api-connect-sales-foundation",
+      "title": "API Connect Sales Foundation",
+      "issuer": "IBM",
+      "issuedAt": "2025-06",
+      "category": "Integration",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767028/portfolio/certifications/mgjiodrnuno56qrgcwdc.png",
+      "credentialUrl": "https://drive.google.com/file/d/1jomvySqIu7cMMg0fW5TcqDmmYPo8Q0Zn/view?usp=sharing"
+    },
+    {
+      "id": "cert-ibm-api-connect-technical-sales-intermediate",
+      "title": "IBM API Connect Technical Sales Intermediate",
+      "issuer": "IBM",
+      "issuedAt": "2025-06",
+      "category": "Integration",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767029/portfolio/certifications/bj7nceuma28dn95evwtm.png",
+      "credentialUrl": "https://drive.google.com/file/d/19T-FZ7KwAyqTjPNj_AAw2kCoWKcAoBbL/view?usp=sharing"
+    },
+    {
+      "id": "cert-cloud-pak-for-integration-sales-foundation-v2",
+      "title": "Cloud Pak for Integration Sales Foundation V2",
+      "issuer": "IBM",
+      "issuedAt": "2025-06",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767031/portfolio/certifications/aqyereeyxmxjvvmcx20u.png",
+      "credentialUrl": "https://drive.google.com/file/d/1H2p4vzP4vIPuRkrYabHnQT2dnMyaX4DE/view?usp=sharing"
+    },
+    {
+      "id": "cert-cloud-pak-for-integration-technical-sales-intermed",
+      "title": "Cloud Pak for Integration Technical Sales Intermediate",
+      "issuer": "IBM",
+      "issuedAt": "2025-06",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767033/portfolio/certifications/pegsucdsb1ub0va8tk4p.png",
+      "credentialUrl": "https://drive.google.com/file/d/1-bIsurUB44A11aaNgF_XpMLTRUF0_z4V/view?usp=sharing"
+    },
+    {
+      "id": "cert-guardium-data-encryption-sales-foundation",
+      "title": "Guardium Data Encryption Sales Foundation",
+      "issuer": "IBM",
+      "issuedAt": "2025-06",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767035/portfolio/certifications/ighewqv7t874cuwjula6.png",
+      "credentialUrl": "https://drive.google.com/file/d/16tOjIbLeVa8aSpJ_wjF1q8T1tXIJUFZb/view?usp=sharing"
+    },
+    {
+      "id": "cert-guardium-data-encryption-technical-sales-intermedi",
+      "title": "Guardium Data Encryption Technical Sales Intermediate",
+      "issuer": "IBM",
+      "issuedAt": "2025-06",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767036/portfolio/certifications/shntoyyxf2vguf8rrw8b.png",
+      "credentialUrl": "https://drive.google.com/file/d/1r3u5FQ7OxtUpIm7flKmEoo2M3xVmI3Wj/view?usp=sharing"
+    },
+    {
+      "id": "cert-sevone-sales-foundation",
+      "title": "SevOne Sales Foundation",
+      "issuer": "IBM",
+      "issuedAt": "2025-05",
+      "category": "Professional",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767038/portfolio/certifications/tfnk8jdqqnfhhgkxugjq.png",
+      "credentialUrl": "https://drive.google.com/file/d/1sAUsIrFu0ICGCwWWUPx1DXUYz4KpbhPr/view?usp=sharing"
+    },
+    {
+      "id": "cert-sevone-intermediate",
+      "title": "SevOne Intermediate",
+      "issuer": "IBM",
+      "issuedAt": "2025-05",
+      "category": "Professional",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767040/portfolio/certifications/onwna9coogw6khju02no.png",
+      "credentialUrl": "https://drive.google.com/file/d/1cacZe81I45BIBXVDXJ53H0CKOVP6D9vT/view?usp=sharing"
+    },
+    {
+      "id": "cert-cloud-tech-fundamentals",
+      "title": "Cloud Tech Fundamentals",
+      "issuer": "ACRONIS",
+      "issuedAt": "2024-12",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767042/portfolio/certifications/gynoknjx2vwoblw9p1ml.png",
+      "credentialUrl": "https://www.credly.com/badges/c4e07de0-1256-4b1f-bc6f-a627feb5e7d8/public_url"
+    },
+    {
+      "id": "cert-data-analytics-essentials",
+      "title": "Data Analytics Essentials",
+      "issuer": "Cisco Networking Academy",
+      "issuedAt": "2024-03",
+      "category": "Data",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767044/portfolio/certifications/rzsflgdrizcy1bqwheur.png",
+      "credentialUrl": "https://drive.google.com/file/d/1onB4D919MXw-6RFlrs1PaOgBf0sHxfL_/view?usp=sharing"
+    },
+    {
+      "id": "cert-cyber-threat-management",
+      "title": "Cyber Threat Management",
+      "issuer": "Cisco Networking Academy",
+      "issuedAt": "2023-07",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767046/portfolio/certifications/dua4qr4enbgreaipebdd.png",
+      "credentialUrl": "https://drive.google.com/file/d/1LYQZKaHB3pHbTUAQoqR-AlnUrwLL5Sva/view?usp=sharing"
+    },
+    {
+      "id": "cert-introduction-to-cybersecurity",
+      "title": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "issuedAt": "2023-07",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767048/portfolio/certifications/swaeza9i1gmv1o0z7rsy.png",
+      "credentialUrl": "https://drive.google.com/file/d/1KhQwzHBC2CCCW32XfKJevSlpsMkmTEM8/view?usp=sharing"
+    },
+    {
+      "id": "cert-ccna-introduction-to-networks",
+      "title": "CCNA: Introduction to Networks",
+      "issuer": "Cisco Networking Academy",
+      "issuedAt": "2020-07",
+      "category": "Networking",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767049/portfolio/certifications/nzwci0zblyra2k1vbn3c.png",
+      "credentialUrl": "https://www.credly.com/badges/61a31160-6ce8-4276-9ef3-218670691da5/public_url"
+    },
+    {
+      "id": "cert-fortanix-certified-administrator",
+      "title": "Fortanix Certified Administrator",
+      "issuer": "Fortanix University",
+      "issuedAt": "2023-08",
+      "category": "Professional",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767051/portfolio/certifications/xyhtig6lyqcigatbt6at.png",
+      "credentialUrl": "https://drive.google.com/file/d/1LAywOwIc0MCu2PapD5xHBxC92AO6ALp5/view?usp=sharing"
+    },
+    {
+      "id": "cert-intro-to-data-analytics",
+      "title": "Intro to Data Analytics",
+      "issuer": "RevoU",
+      "issuedAt": "2022-08",
+      "category": "Data",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767053/portfolio/certifications/e4lzrd0fhipqb1gxyog0.png",
+      "credentialUrl": "https://drive.google.com/file/d/1LitlG8ly2BWsgH6mMjUoHbzsEyWBsFp_/view?usp=sharing"
+    },
+    {
+      "id": "cert-pmp-project-management-fundamental-concepts-for-be",
+      "title": "PMP Project Management - Fundamental Concepts for Beginners",
+      "issuer": "Alison.com",
+      "issuedAt": "2023-07",
+      "category": "Project Management",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767054/portfolio/certifications/f61cfgqlyvs5gv1zbad9.png",
+      "credentialUrl": "https://alison.com/certification/check/%242y%2410%24FTtCnOYDxzQyNKgEUkRrkepzzxJWPz1DftmpOZUKX1MzfJzYsnQe2"
+    },
+    {
+      "id": "cert-diploma-in-project-management",
+      "title": "Diploma in Project Management",
+      "issuer": "Alison.com",
+      "issuedAt": "2023-07",
+      "category": "Project Management",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767054/portfolio/certifications/f61cfgqlyvs5gv1zbad9.png",
+      "credentialUrl": "https://alison.com/certification/check/%242y%2410%24C3e2Qc3J39SLNnu813HOOesHPajvUGlvjwzLt7R8mX4f4QLnTP6.W"
+    },
+    {
+      "id": "cert-ccna-cybersecurity-operations",
+      "title": "CCNA CyberSecurity Operations",
+      "issuer": "Digitalent Kominfo",
+      "issuedAt": "2020-07",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767056/portfolio/certifications/n8onciddbvtropt5b6ah.png",
+      "credentialUrl": "https://drive.google.com/file/d/1u6w3aQ5-xTocnkOgdlo7SzN9vkyP-Y71/view?usp=sharing"
+    },
+    {
+      "id": "cert-devops-series-server-automation",
+      "title": "DevOps Series : Server Automation",
+      "issuer": "Udemy",
+      "issuedAt": "2020-07",
+      "category": "DevOps",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767058/portfolio/certifications/numbglymaswdsjnymll3.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tzyAGIbACiBCZIY-qmlu6DEgGnAks-MG/view?usp=sharing"
+    },
+    {
+      "id": "cert-ethical-hacking-course",
+      "title": "Ethical Hacking Course",
+      "issuer": "Udemy",
+      "issuedAt": "2020-07",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767058/portfolio/certifications/numbglymaswdsjnymll3.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tXrB8sUE68WhaMV3jDjY2SBcuNOM1iNe/view?usp=sharing"
+    },
+    {
+      "id": "cert-advanced-cybersecurity-malware",
+      "title": "Advanced Cybersecurity Malware",
+      "issuer": "Udemy",
+      "issuedAt": "2020-07",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767058/portfolio/certifications/numbglymaswdsjnymll3.png",
+      "credentialUrl": "https://drive.google.com/file/d/1LweYv8pc4b4KDnT170tLjS1kdWlT9gGi/view?usp=sharing"
+    },
+    {
+      "id": "cert-cyber-security-foundation",
+      "title": "Cyber Security Foundation",
+      "issuer": "Certi Prof",
+      "issuedAt": "2020-11",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767060/portfolio/certifications/muf2r2vbsnmr1c9y0k1o.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tBKDqKG6YRXOSBIX6Dz-dhX10VZ3k-cR/view?usp=sharing"
+    },
+    {
+      "id": "cert-certified-network-security-specialist",
+      "title": "Certified Network Security Specialist",
+      "issuer": "International Cybersecurity Institute",
+      "issuedAt": "2020-06",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767062/portfolio/certifications/ehnvn8ukx2fldqhohdoy.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tw0xq-oSTNY777_C8acNW4jEUHpSunyi/view?usp=sharing"
+    },
+    {
+      "id": "cert-nse-2-network-security-associate",
+      "title": "NSE 2 Network Security Associate",
+      "issuer": "Fortinet Institute",
+      "issuedAt": "2020-10",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767063/portfolio/certifications/h0e7pav49daprosvivcz.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tj2smrHbqEWucR7XN4q55dtShLeR6xN9/view?usp=sharing"
+    },
+    {
+      "id": "cert-solutions-architect-associate",
+      "title": "Solutions Architect - Associate",
+      "issuer": "AWS Cloud",
+      "issuedAt": "2019-02",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767064/portfolio/certifications/btgcqn5tavw5zx3kmoqc.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tJ-_SIG7I2hbphlQ-m2oJ_nN2p65EEkq/view?usp=sharing"
+    },
+    {
+      "id": "cert-oracle-certified-foundation-associate",
+      "title": "Oracle Certified Foundation Associate",
+      "issuer": "Oracle Cloud",
+      "issuedAt": "2022-06",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767066/portfolio/certifications/ttrpgclomfnghrydlvke.png",
+      "credentialUrl": "https://drive.google.com/file/d/16rNu9kLZxpMQvmLLkGpxRoCL-Ns1xlrp/view?usp=sharing"
+    },
+    {
+      "id": "cert-cloud-computing-specialist",
+      "title": "Cloud Computing Specialist",
+      "issuer": "Alibaba Cloud",
+      "issuedAt": "2019-11",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767068/portfolio/certifications/hqshfy2ikcehsv7yd5tu.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tNyiPM1Fjc0zV60o3S9tfAoImEIMPBS9/view?usp=sharing"
+    },
+    {
+      "id": "cert-et80-xg-firewall-v17-0",
+      "title": "ET80-XG Firewall V17.0",
+      "issuer": "Sophos Certified Engineer",
+      "issuedAt": "2019-04",
+      "category": "Security",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767069/portfolio/certifications/egx1ywmlzcmcm9498m8g.png",
+      "credentialUrl": "https://drive.google.com/file/d/1t_Z_Qm7ODhe9lB7oUyaQW-hTwlBxqgQP/view?usp=sharing"
+    },
+    {
+      "id": "cert-zyxel-certified-network-professional",
+      "title": "Zyxel Certified Network Professional",
+      "issuer": "Zyxel Certified",
+      "issuedAt": "2019-10",
+      "category": "Networking",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767071/portfolio/certifications/weoxrz7fyuphaj0vds8s.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tQslzkPVk8e05U_uZmT31cskQEw9O_y9/view?usp=sharing"
+    },
+    {
+      "id": "cert-nutanix-end-user-computing-administration-online",
+      "title": "Nutanix End User Computing Administration Online",
+      "issuer": "Nutanix University",
+      "issuedAt": "2022-06",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767072/portfolio/certifications/rhymf1mvvwlpmi30cu7k.png",
+      "credentialUrl": "https://drive.google.com/file/d/16QjxvVrJH-iO9-HvrVP0vHNVd1dvUtC8/view?usp=sharing"
+    },
+    {
+      "id": "cert-networking-fundamental",
+      "title": "Networking Fundamental",
+      "issuer": "Microsoft Academy",
+      "issuedAt": "2018-12",
+      "category": "Networking",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767074/portfolio/certifications/ifekznehfq5rfgqgfcpl.png",
+      "credentialUrl": "https://drive.google.com/file/d/1t2NmdksMm_nhHsOiaYfuC_X9yaYWWJXS/view?usp=sharing"
+    },
+    {
+      "id": "cert-multi-cloud-network-associate",
+      "title": "Multi Cloud Network Associate",
+      "issuer": "Aviatrix Certified Engineer",
+      "issuedAt": "2020-07",
+      "category": "Cloud",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767075/portfolio/certifications/ccf5wj3eu1oyah6ui5aw.png",
+      "credentialUrl": "https://drive.google.com/file/d/1uLecpihuPO0LSlN1DUIVDLCC_8hlTyjh/view?usp=sharing"
+    },
+    {
+      "id": "cert-network-device-certified",
+      "title": "Network Device Certified",
+      "issuer": "Cybrary",
+      "issuedAt": "2018-12",
+      "category": "Networking",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767077/portfolio/certifications/b9kckfrbrhmhkez0ons4.png",
+      "credentialUrl": "https://drive.google.com/file/d/1u4fdPpO_CS-rqxyeLMnAuN0kKUraqKSw/view?usp=sharing"
+    },
+    {
+      "id": "cert-html-fundamental",
+      "title": "HTML Fundamental",
+      "issuer": "sololearn",
+      "issuedAt": "2018-12",
+      "category": "Professional",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767079/portfolio/certifications/od8n6on3lwsuil1h73hm.png",
+      "credentialUrl": "https://drive.google.com/file/d/1tdSWallRatCu9vi9K7GXLoXNAd4HM7gK/view?usp=sharing"
+    },
+    {
+      "id": "cert-secure-computer-user",
+      "title": "Secure Computer User",
+      "issuer": "Netkrom",
+      "issuedAt": "2018-12",
+      "category": "Professional",
+      "image": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767080/portfolio/certifications/n4pzid6u12rr92erbu75.png",
+      "credentialUrl": "https://drive.google.com/file/d/1uKnTqbvJvbVRe6pIrHnvmYcq_ASnguE-/view?usp=sharing"
+    }
+  ],
+  "project_urls": {
+    "CallHQ": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767083/portfolio/projects/wt1z3wvll1npt4459oo4.png",
+    "Whatsapp Automation": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767086/portfolio/projects/c4gl2pkebgwp0s7xqcot.png",
+    "Broki": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767089/portfolio/projects/fuokkfmzbmgchplmyn14.png",
+    "Orrdr.com": "https://res.cloudinary.com/dgdonqxya/image/upload/v1780767092/portfolio/projects/ir6anx2pymtjmr9rax8p.png"
+  },
+  "uploaded_count": 39
+}

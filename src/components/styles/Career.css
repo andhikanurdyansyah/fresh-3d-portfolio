@@ -179,8 +179,8 @@
 @media only screen and (max-width: 1025px) {
   .career-section {
     padding: 70px 0px;
-    padding-top: 220px;
-    margin-top: -200px;
+    padding-top: 60px;
+    margin-top: 0;
     margin-bottom: 0;
   }
 }
@@ -197,6 +197,17 @@
     width: 100%;
     padding-left: 10%;
     box-sizing: border-box;
+  }
+
+  /* stack role + period so long enterprise job titles never collide with the date */
+  .career-info-in {
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+  }
+  .career-info h3 {
+    font-size: 26px;
+    line-height: 28px;
   }
 
   .career-timeline {
@@ -234,8 +245,8 @@
   }
 
   .career-section {
-    padding-top: 90px;
-    margin-top: -70px;
+    padding-top: 50px;
+    margin-top: 0;
 
     align-items: start;
     place-items: inherit;
